@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kim Sophie Schubert – Bewerbung bei der Werbeagentur Falkenstein</title>
+
+<style>
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  --bg: #eceef2;
+  --band: #e1e5eb;
+  --surface: #f8f9fb;
+  --text: #222428;
+  --muted: #5d6068;
+  --accent: #f28c1e;
+  --accent-ink: #1d1f23;
+  --line: #d3d8e0;
+  --hero: #111d33;
+  --hero-text: #f4f1ec;
+  --me: #b85a00;
+  --me-ink: #ffffff;
+  --fk-card: #182740;
+  --fk-line: #2a3b58;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1d22;
+    --band: #20242a;
+    --surface: #2a2e35;
+    --text: #f1eee9;
+    --muted: #a9adb5;
+    --line: #383d46;
+    --hero: #0a1424;
+    --hero-text: #f4f1ec;
+    --me: #f28c1e;
+    --me-ink: #1d1f23;
+    --fk-card: #14223a;
+    --fk-line: #26364f;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #1a1d22;
+  --band: #20242a;
+  --surface: #2a2e35;
+  --text: #f1eee9;
+  --muted: #a9adb5;
+  --line: #383d46;
+  --hero: #0a1424;
+  --hero-text: #f4f1ec;
+  --me: #f28c1e;
+  --me-ink: #1d1f23;
+  --fk-card: #14223a;
+  --fk-line: #26364f;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* HEADER */
+
+header.hero {
+  background: var(--hero);
+  color: var(--hero-text);
+  padding: 4.5rem 0 4rem;
+  border-bottom: 6px solid var(--accent);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .8rem;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  line-height: 1.1;
+  margin: .6rem 0 1rem;
+}
+
+h1 span {
+  color: var(--accent);
+}
+
+.lead {
+  max-width: 36rem;
+  font-size: 1.15rem;
+  color: #d6d2ca;
+  margin: 0 0 2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  text-decoration: none;
+  padding: .8rem 1.5rem;
+  border-radius: .4rem;
+  margin: 0 .6rem .6rem 0;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--hero-text);
+  border: 2px solid var(--accent);
+}
+
+/* NAVIGATION */
+
+nav {
+  background: var(--hero);
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  border-bottom: 1px solid #00000033;
+}
+
+nav .wrap {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding-top: .7rem;
+  padding-bottom: .7rem;
+}
+
+nav a {
+  color: var(--hero-text);
+  text-decoration: none;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* SECTIONS */
+
+section {
+  padding: 3.5rem 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin: 0 0 1.2rem;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  background: var(--me);
+  margin-top: .5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  padding: 1.2rem;
+}
+
+.card h3 {
+  margin: .2rem 0 .4rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.num {
+  color: var(--me);
+  font-weight: 800;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 760px) {
+  .about {
+    grid-template-columns: 220px 1fr;
+  }
+}
+
+.photo {
+  position: relative;
+  isolation: isolate;
+  width: 200px;
+  max-width: 100%;
+  margin: 0 0 1rem 14px;
+}
+
+.photo .ph {
+  position: relative;
+  aspect-ratio: 591/827;
+  border-radius: 50% 50% 24px 24px/35.7% 35.7% 24px 24px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--muted);
+  font-size: .9rem;
+  padding: 1.5rem;
+  box-shadow: 0 12px 32px #0000001f;
+}
+
+.photo::before {
+  content: "";
+  position: absolute;
+  inset: -14px 14px 14px -14px;
+  border: 1.5px solid var(--me);
+  border-radius: 50% 50% 24px 24px/35.7% 35.7% 24px 24px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.photo::after {
+  content: "";
+  position: absolute;
+  inset: 22px -22px -22px 22px;
+  background: var(--band);
+  border-radius: 50% 50% 24px 24px/35.7% 35.7% 24px 24px;
+  z-index: -1;
+}
+
+/* TIMELINE */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 3px solid var(--me);
+}
+
+.timeline li {
+  padding: 0 0 1.3rem 1.2rem;
+  position: relative;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: .45rem;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--me);
+}
+
+.timeline b {
+  display: block;
+}
+
+.timeline small {
+  color: var(--muted);
+}
+
+/* TAGS */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  background: var(--surface);
+  border: 1px solid var(--me);
+  border-radius: 2rem;
+  padding: .3rem .9rem;
+  font-size: .95rem;
+}
+
+section:not(.fk) {
+  border-top: 1px solid var(--line);
+}
+
+/* FALKENSTEIN SECTION */
+
+.fk {
+  background: var(--hero);
+  color: var(--hero-text);
+}
+
+.fk h2::after {
+  background: var(--accent);
+}
+
+.fk .num {
+  color: var(--accent);
+}
+
+.fk .card {
+  background: var(--fk-card);
+  border-color: var(--fk-line);
+  color: var(--hero-text);
+}
+
+.fk .card p {
+  color: #b9c2d3;
+}
+
+/* CONTACT */
+
+.contact {
+  border-top: 1px solid var(--line);
+}
+
+.contact a {
+  color: var(--me);
+}
+
+.contact .btn {
+  background: var(--me);
+  color: var(--me-ink);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--band);
+  color: var(--muted);
+  text-align: center;
+  font-size: .85rem;
+  padding: 1.2rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="hero">
+  <div class="wrap">
+
+    <div class="eyebrow">
+      Bewerbung um zwei Praktika 2027
+    </div>
+
+    <h1>
+      Hallo, ich bin <span>Kim Sophie Schubert</span>.
+    </h1>
+
+    <p class="lead">
+      Gelernte Sport- und Fitnesskauffrau, jetzt in der
+      Umschulung zur Kauffrau im E-Commerce. Mit ersten
+      Erfahrungen in SEO und Content, viel Kundenkontakt
+      und dem Wunsch, in einer Agentur zu lernen und
+      langfristig anzukommen.
+    </p>
+
+    <a class="btn" href="#kontakt">
+      Kontakt aufnehmen
+    </a>
+
+    <a class="btn ghost" href="#ueber-mich">
+      Mehr über mich
+    </a>
+
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <div class="wrap">
+    <a href="#ueber-mich">Über mich</a>
+    <a href="#erfahrung">Erfahrung</a>
+    <a href="#warum">Warum Falkenstein</a>
+    <a href="#staerken">Das bringe ich mit</a>
+    <a href="#werdegang">Werdegang</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+</nav>
+
+<!-- ÜBER MICH -->
+
+<section id="ueber-mich">
+  <div class="wrap">
+
+    <h2>Über mich</h2>
+
+    <div class="about">
+
+      <figure class="photo">
+        <div class="ph">
+          Hier kommt dein neues Foto hin
+        </div>
+      </figure>
+
+      <div>
+
+        <p>
+          Ich habe von 2018 bis 2021 eine Ausbildung zur
+          Sport- und Fitnesskauffrau gemacht und danach bis
+          2024 bei INJOY in Papenburg gearbeitet. Dort habe
+          ich Kundinnen und Kunden beraten, Kurse geplant
+          und geleitet und nebenbei Content geplant und
+          gedreht sowie die Social-Media-Accounts gepflegt.
+          Aus gesundheitlichen Gründen musste ich diesen
+          Beruf aufgeben. Ich habe das als Chance genommen,
+          mich neu auszurichten, und mache jetzt eine
+          Umschulung zur Kauffrau im E-Commerce beim
+          Berufsförderungswerk Leipzig. Marketing und Social
+          Media haben mich schon im Studio neugierig gemacht,
+          und ich möchte daraus meinen neuen Beruf machen.
+        </p>
+
+        <p>
+          Ich bin ein positiver, lebensfroher Mensch, komme
+          mit sehr unterschiedlichen Menschen gut aus und
+          lerne schnell. Abseits vom Job male ich abstrakte
+          Bilder mit Acryl und pflege meinen eigenen
+          Schrebergarten im Kleingartenverein „Westendgärten“:
+          Kreativität auf der Leinwand, Geduld im Beet.
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ERFAHRUNG -->
+
+<section id="erfahrung" class="band">
+  <div class="wrap">
+
+    <h2>Meine Erfahrung</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="num">INJOY Papenburg · 2018–2024</span>
+        <h3>Kundenberatung &amp; Kurse</h3>
+        <p>
+          Ich habe Kundinnen und Kunden beraten und Kurse
+          geplant und geleitet. Das Auftreten vor Gruppen
+          und der Umgang mit ganz unterschiedlichen Menschen
+          sind mir vertraut.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="num">INJOY Papenburg · nebenbei</span>
+        <h3>Social Media &amp; Content</h3>
+        <p>
+          Ich habe Content geplant und gedreht sowie die
+          Social-Media-Accounts gepflegt. Dabei habe ich
+          erste Marketing-Erfahrung gesammelt.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="num">2026 · 4 Wochen</span>
+        <h3>Praktikum bei Preisvergleich.de</h3>
+        <p>
+          Ich habe Webseiten optimiert (erste SEO-Erfahrung),
+          neue Texte geschrieben, Seiten mit WordPress
+          aufgebaut sowie Affiliate-Partner ausgewählt
+          und Anzeigen angepasst. Das Praktikumszeugnis
+          liegt meiner Bewerbung bei.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="num">Eigenes Projekt</span>
+        <h3>Meine Bewerbungsseite</h3>
+        <p>
+          Konzept und Inhalte stammen von mir, die Umsetzung
+          in HTML und CSS habe ich mit KI-Unterstützung
+          entwickelt. Mit Dunkelmodus, Handy- und Druckansicht.
+          Die Bewerbungsseite soll ein Beispiel dafür sein,
+          wie ich KI-Tools gezielt einsetze.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WARUM FALKENSTEIN -->
+
+<section id="warum" class="fk">
+  <div class="wrap">
+
+    <h2>Warum die Werbeagentur Falkenstein?</h2>
+
+    <p>
+      Falkenstein steht für Marketing, Design und Web aus
+      einer Hand, und das seit über 25 Jahren in Leipzig.
+      Genau diese Verbindung reizt mich, weil im E-Commerce
+      Sichtbarkeit, Gestaltung und Technik zusammenspielen.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="num">01</span>
+        <h3>Webdesign &amp; SEO</h3>
+
+        <p>
+          <b>Das möchte ich lernen:</b>
+          wie Webseiten gefunden werden und überzeugen.
+        </p>
+
+        <p style="margin-top:.5rem">
+          <b>Das bringe ich mit:</b>
+          erste Erfahrung aus dem Praktikum mit WordPress
+          und Webseiten-Optimierung.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="num">02</span>
+        <h3>Onlinemarketing</h3>
+
+        <p>
+          <b>Das möchte ich lernen:</b>
+          Kampagnen planen, ausspielen und auswerten.
+        </p>
+
+        <p style="margin-top:.5rem">
+          <b>Das bringe ich mit:</b>
+          erste Einblicke in Affiliate-Marketing
+          und Online-Anzeigen.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Content, Foto &amp; Video</h3>
+
+        <p>
+          <b>Das möchte ich lernen:</b>
+          wie professioneller Content entsteht und wirkt.
+        </p>
+
+        <p style="margin-top:.5rem">
+          <b>Das bringe ich mit:</b>
+          Content geplant und gedreht, Accounts gepflegt,
+          Texte mit Canva und KI.
+        </p>
+      </div>
+
+    </div>
+
+    <div style="
+      margin-top:1.5rem;
+      padding:1.2rem 1.4rem;
+      border-left:4px solid var(--accent);
+      background:var(--fk-card);
+      border-radius:.4rem;
+    ">
+
+      <span class="num">Was mir aufgefallen ist</span>
+
+      <p style="margin:.4rem 0 0;color:#b9c2d3">
+        Der Beitrag „Barrierefreiheit 2025“ im Newsblog
+        der Agentur hat mich besonders angesprochen,
+        weil [dein Grund, nach dem Lesen].
+        [Ein Satz dazu, was du daraus mitnimmst oder wie
+        du das auf deiner eigenen Seite berücksichtigt hast.]
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STÄRKEN -->
+
+<section id="staerken">
+  <div class="wrap">
+
+    <h2>Das bringe ich mit</h2>
+
+    <ul class="tags">
+      <li>Kundenkontakt &amp; Kommunikation</li>
+      <li>Social Media &amp; Content</li>
+      <li>Erste Erfahrung mit WordPress &amp; Webseiten-Optimierung</li>
+      <li>Texte, Canva &amp; KI-Content</li>
+      <li>Affiliate-Marketing (erste Einblicke)</li>
+      <li>Eigenständiges Arbeiten</li>
+      <li>Kreativität (abstrakte Malerei)</li>
+      <li>Kursleitung &amp; Kundenberatung</li>
+      <li>Englisch (B2.1, ich lerne weiter)</li>
+      <li>MS Office (Word, PowerPoint, Excel)</li>
+    </ul>
+
+    <h3 style="margin:2rem 0 .8rem">
+      Daran arbeite ich bis zum Praktikum
+    </h3>
+
+    <ul class="tags">
+      <li>SEO-Grundlagen aufbauen</li>
+      <li>Englisch ausbauen (aktuell im Unterricht)</li>
+      <li>[weiteres Thema]</li>
+    </ul>
+
+    <p style="margin-top:1.5rem">
+      Ich lerne schnell, frage nach, wenn etwas unklar ist,
+      und bringe Ideen ein. Besonders freue ich mich darauf,
+      in den Praktika echte Projekte zu begleiten.
+    </p>
+
+  </div>
+</section>
+
+<!-- WERDEGANG -->
+
+<section id="werdegang" class="band">
+  <div class="wrap">
+
+    <h2>Mein Werdegang</h2>
+
+    <ul class="timeline">
+
+      <li>
+        <b>01/2026 – 06/2028 · Umschulung Kauffrau im E-Commerce</b>
+        <small>
+          Berufsförderungswerk Leipzig · Ziel: IHK-Abschluss
+        </small>
+      </li>
+
+      <li>
+        <b>2026 · Praktikum bei Preisvergleich.de</b>
+        <small>
+          4 Wochen · SEO, WordPress, Texte, Affiliate-Marketing
+        </small>
+      </li>
+
+      <li>
+        <b>06/2024 – 01/2026 · Rehabilitation und Neuorientierung</b>
+        <small>
+          Gesundheitliche Rehabilitation
+        </small>
+      </li>
+
+      <li>
+        <b>07/2021 – 05/2024 · Sport- und Fitnesskauffrau</b>
+        <small>
+          INJOY Papenburg · Kundenberatung, Kurse,
+          nebenbei Social Media
+        </small>
+      </li>
+
+      <li>
+        <b>08/2018 – 06/2021 · Ausbildung zur Sport- und Fitnesskauffrau</b>
+        <small>
+          INJOY Papenburg und BBS Wechloy Oldenburg ·
+          Schwerpunkt Marketing, Veranstaltungsplanung
+        </small>
+      </li>
+
+      <li>
+        <b>2017 – 2018 · Berufsfachschule Wirtschaft und Bürodienstleistungen</b>
+        <small>
+          BBS Papenburg · Erweiterter Sekundarabschluss I
+        </small>
+      </li>
+
+    </ul>
+
+    <p>
+      <b>Gesucht:</b>
+      Zwei Praktika im Jahr 2027 in der Agentur,
+      eines mit 6 Monaten ([Zeitraum]) und eines mit
+      2 Monaten ([Zeitraum]), gern mit Perspektive
+      auf eine langfristige Zusammenarbeit.
+    </p>
+
+  </div>
+</section>
+
+<!-- KONTAKT -->
+
+<section id="kontakt" class="contact">
+  <div class="wrap">
+
+    <h2>Lassen Sie uns sprechen</h2>
+
+    <p>
+      Ich freue mich über ein Gespräch oder ein
+      Kennenlernen vor Ort.
+    </p>
+
+    <p>
+      E-Mail:
+      <a href="mailto:kimschubert@outlook.com">
+        kimschubert@outlook.com
+      </a>
+      <br>
+
+      Telefon:
+      <a href="tel:+491703895686">
+        0170 3895686
+      </a>
+      <br>
+
+      Ort: Leipzig
+    </p>
+
+    <a class="btn" href="mailto:kimschubert@outlook.com">
+      E-Mail schreiben
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  © 2026 Kim Sophie Schubert · Leipzig
+</footer>
+
+</body>
+</html>
